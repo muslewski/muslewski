@@ -6,10 +6,11 @@
 |------|--------|-----------|---------|
 | brand-banner | active | ok | Profile hero banner — AVIF/WebP delivery pair (aurora dawn art) plus originals under assets/ for the GitHub README picture block. |
 | mascot-gif | seeded | seeded | Root programmer.gif mascot animation — large GIF asset at repo root, separate from the optimized banner pair. |
-| profile-readme | active | ok | GitHub profile README for Mateusz Muślewski — bio, Building links (SAGE, memory-atlas, Eventizer), stack badges, and connect copy. |
+| profile-readme | active | ⚠ stale | GitHub profile README for Mateusz Muślewski — bio, Building links (SAGE, memory-atlas, Eventizer), stack badges, and connect copy. |
 
 ## ⚠ Verification gaps
 
+- zone profile-readme: ⚠ stale — code changed since verifiedAt, review and re-stamp
 - zone mascot-gif: seeded — not yet verified (verifiedAt: unverified)
 
 ## ⚠ Graph coherence

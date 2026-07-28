@@ -1,8 +1,8 @@
 <p align="center">
   <picture>
-    <source srcset="assets/banner.avif" type="image/avif">
-    <source srcset="assets/banner.webp" type="image/webp">
-    <img src="assets/banner.webp" alt="Mateusz Muślewski — dev tools · watch the fleet · forecast the limit" width="100%">
+    <source srcset="assets/banner-aurora.avif" type="image/avif">
+    <source srcset="assets/banner-aurora.webp" type="image/webp">
+    <img src="assets/banner-aurora.webp" alt="Mateusz Muślewski — dev tools · watch the fleet · forecast the limit" width="100%">
   </picture>
 </p>
 

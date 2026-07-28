@@ -5,7 +5,7 @@ tags: [assets, banner, brand, media]
 status: active
 created: 2026-07-21
 updated: 2026-07-28
-verifiedAt: bc2d4e12
+verifiedAt: 6677a0fd
 owns:
   routes: []
   testids: []
@@ -29,7 +29,7 @@ Whole `assets/**` tree — optimized outputs + originals. Exploratory variants m
 
 ## Invariants
 
-- README `<picture>` points at `assets/banner.avif` then `assets/banner.webp`.
+- README `<picture>` points at `assets/banner-aurora.avif` then `assets/banner-aurora.webp` (renamed for CDN/browser cache-bust when art changes).
 - Delivery dimensions stay 1600×448.
 
 ## Lineage
