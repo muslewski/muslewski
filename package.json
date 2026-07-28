@@ -1,0 +1,17 @@
+{
+  "name": "muslewski",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "atlas": "atlas",
+    "atlas:gate": "atlas gate",
+    "atlas:doctor": "atlas doctor",
+    "atlas:wire": "atlas wire all",
+    "predev": "atlas gate",
+    "mind:check": "atlas check",
+    "mind:build": "atlas build"
+  },
+  "devDependencies": {
+    "memory-atlas": "0.5.2"
+  }
+}
