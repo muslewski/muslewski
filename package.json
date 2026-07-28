@@ -12,6 +12,6 @@
     "mind:build": "atlas build"
   },
   "devDependencies": {
-    "memory-atlas": "0.5.2"
+    "memory-atlas": "0.5.3"
   }
 }
