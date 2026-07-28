@@ -5,7 +5,7 @@ tags: [assets, banner, brand, media]
 status: active
 created: 2026-07-21
 updated: 2026-07-28
-verifiedAt: 346e6bee
+verifiedAt: bc2d4e12
 owns:
   routes: []
   testids: []
