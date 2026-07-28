@@ -4,15 +4,13 @@
 
 | Zone | Status | Freshness | Summary |
 |------|--------|-----------|---------|
-| brand-banner | seeded | seeded | Profile hero banner media — AVIF/WebP optimized pair plus SVG original under assets/ for the GitHub README picture block. |
+| brand-banner | active | ok | Profile hero banner — AVIF/WebP delivery pair (aurora dawn art) plus originals under assets/ for the GitHub README picture block. |
 | mascot-gif | seeded | seeded | Root programmer.gif mascot animation — large GIF asset at repo root, separate from the optimized banner pair. |
-| profile-readme | seeded | seeded | GitHub profile README for Mateusz Muślewski — bio, Building links (SAGE, token-oracle, Eventizer), stack badges, and connect copy. |
+| profile-readme | active | ok | GitHub profile README for Mateusz Muślewski — bio, Building links (SAGE, memory-atlas, Eventizer), stack badges, and connect copy. |
 
 ## ⚠ Verification gaps
 
-- zone brand-banner: seeded — not yet verified (verifiedAt: unverified)
 - zone mascot-gif: seeded — not yet verified (verifiedAt: unverified)
-- zone profile-readme: seeded — not yet verified (verifiedAt: unverified)
 
 ## ⚠ Graph coherence
 
