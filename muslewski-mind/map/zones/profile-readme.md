@@ -1,11 +1,11 @@
 ---
 type: zone
-summary: "GitHub profile README for Mateusz Muślewski — bio, Building links (SAGE, token-oracle, Eventizer), stack badges, and connect copy."
+summary: "GitHub profile README for Mateusz Muślewski — bio, Building links (SAGE, memory-atlas, Eventizer), stack badges, and connect copy."
 tags: [profile, github, readme, personal]
-status: seeded
+status: active
 created: 2026-07-21
-updated: 2026-07-21
-verifiedAt: unverified
+updated: 2026-07-28
+verifiedAt: 346e6bee
 owns:
   routes: []
   testids: []
@@ -21,7 +21,7 @@ sources: []
 
 ## What this is
 
-Thin personal/GitHub profile surface: about text, product links (SAGE, token-oracle, Eventizer), tech stack badges, exploring list, and contact CTA. No application runtime — markdown only.
+Thin personal/GitHub profile surface: about text, product links (SAGE, memory-atlas, Eventizer), tech stack badges, exploring list, and contact CTA. No application runtime — markdown only.
 
 ## Anchors
 
@@ -29,8 +29,8 @@ Single tracked file `README.md` is the whole profile copy surface. Banner `<pict
 
 ## Invariants
 
-None claimed on seed.
+Building list currently: SAGE, memory-atlas, Eventizer (token-oracle removed from profile surface).
 
 ## Lineage
 
-Inferred from README content on 2026-07-21 seed pass (thin personal site).
+Inferred from README content on 2026-07-21 seed pass (thin personal site). 2026-07-28: Building swapped token-oracle for memory-atlas.

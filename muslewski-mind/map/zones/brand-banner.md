@@ -1,11 +1,11 @@
 ---
 type: zone
-summary: "Profile hero banner media — AVIF/WebP optimized pair plus SVG original under assets/ for the GitHub README picture block."
+summary: "Profile hero banner — AVIF/WebP delivery pair (aurora dawn art) plus originals under assets/ for the GitHub README picture block."
 tags: [assets, banner, brand, media]
-status: seeded
+status: active
 created: 2026-07-21
-updated: 2026-07-21
-verifiedAt: unverified
+updated: 2026-07-28
+verifiedAt: 346e6bee
 owns:
   routes: []
   testids: []
@@ -21,16 +21,17 @@ sources: []
 
 ## What this is
 
-Brand art for the profile header: `banner.avif` / `banner.webp` delivery pair and `originals/banner.svg` master. Matches the AVIF-first picture pattern used on other muslewski marketing repos.
+Brand art for the profile header: `banner.avif` / `banner.webp` delivery pair. Current art is an aurora-enhanced dawn ridgeline (Imagine atmosphere + original typography composite). Masters: `originals/banner-aurora.png` (shipped look) and `originals/banner.svg` (pre-aurora flat SVG). Matches the AVIF-first picture pattern used on other muslewski marketing repos.
 
 ## Anchors
 
-Whole `assets/**` tree — optimized outputs + originals only.
+Whole `assets/**` tree — optimized outputs + originals. Exploratory variants may live under `assets/variants/` and are not required for README delivery.
 
 ## Invariants
 
-None claimed on seed.
+- README `<picture>` points at `assets/banner.avif` then `assets/banner.webp`.
+- Delivery dimensions stay 1600×448.
 
 ## Lineage
 
-Inferred from `assets/` tree on 2026-07-21 seed pass.
+Seeded 2026-07-21 from `assets/` tree. 2026-07-28: swapped flat dawn for aurora variant (V1 Imagine experiment); type restored from prior banner.
